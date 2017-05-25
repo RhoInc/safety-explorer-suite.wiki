@@ -21,7 +21,7 @@ An explorer object, typically created by the `safetyExplorerSuite.createExplorer
 ## explorer.init(dataArray, loadcsv=false)
 `function`
 
-A function to initialize an explorer. `dataArray` is an array of objects providing data for the various safety charts, either via paths to comma-delimited data files (when `loadcsv=true`) or by providing valid json data for each chart (when `loadcsv=false`, which is the default. Details for the dataArray object are described below.
+A function to initialize an explorer. `dataArray` is an array of objects providing data for the various safety charts, either via paths to comma-delimited data files (when `loadcsv=true`) or by providing valid json data for each chart (when `loadcsv=false`, which is the default). Full specifications for the dataArray object are provided below.
 
 #dataArray
 `array` of `object`
