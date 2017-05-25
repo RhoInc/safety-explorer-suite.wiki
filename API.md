@@ -1,1 +1,47 @@
-#API
+# safetyExplorerSuite
+`object`
+
+The safetyExplorerSuite namespace represented as an object whose properties and methods provide access to the functions needed to create and modify `explorer` objects.
+
+## safetyExplorerSuite.createExplorer(element, config)
+a factory to create an explorer.
+
+**returns:** `explorer`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `string` | CSS selector identifying the element in which to create the chart; defaults to `"body"` |
+| config | `object` | config object specifying all options for how the explorer is to appear and behave; see [Configuration](Configuration) |
+
+# explorer
+`object`
+
+An explorer object, typically created by the `safetyExplorerSuite.createExplorer()` method. 
+
+## explorer.init(dataArray, loadcsv=false)
+`function`
+
+A function to initialize an explorer. `dataArray` is an array of objects providing data for the various safety charts, either via paths to comma-delimited data files (when `loadcsv=true`) or by providing valid json data for each chart (when `loadcsv=false`, which is the default. Details for the dataArray object are described below.
+
+#dataArray
+`array` of `object`
+
+An object describing the data used in `explorer.init()`
+
+## dataArray[].type
+`string` **required**
+
+A string specifying the type of file. Valid entries are "AEs" and "Labs". 
+
+## dataArray[].path
+`string`
+
+Path to a comma-delimited (.csv) file to be loaded using [d3.csv()](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md). Only used when `loadcsv=true` in `explorer.init()`. 
+
+## dataArray[].raw
+`object`
+
+An object containing the raw data for the data formatted using the standard format used by [d3.csv()](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md) (an array of objects, with one object per row of data). This is loaded using `dataArray[].path` when `loadcsv=true`, but should be provided by the user when `loadcsv=false`. 
+
+
+
