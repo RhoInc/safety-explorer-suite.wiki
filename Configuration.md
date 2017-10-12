@@ -18,6 +18,7 @@ An array listing which safety explorer renderers to include in the output. All a
  - "safety-outlier-explorer"
  - "safety-shift-plot"
  - "safety-results-over-time"
+ - "paneled-outlier-explorer"
 
 **default:** `null`
 
