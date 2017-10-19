@@ -7,6 +7,14 @@ The most straightforward way to customize an Safety Explorer Suite is by using a
 
 an object passed to `safetyExplorerSuite()` which controls the settings and appearance of the output. 
 
+## settings.title
+
+`string`
+
+Optional title (e.g. study name) to be displayed above the nav. 
+
+** default:** `null`
+
 ## settings.renderers
 
 `array` or `string`
