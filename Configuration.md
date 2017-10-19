@@ -11,7 +11,15 @@ an object passed to `safetyExplorerSuite()` which controls the settings and appe
 
 `string`
 
-Optional title (e.g. study name) to be displayed above the nav. 
+Optional title (e.g. study name) to be displayed in large text (`using <h1> tag`) above the nav. 
+
+** default:** `null`
+
+## settings.instructions
+
+`string`
+
+Optional instructions to be displayed in small text (`using <small> tag`) above the nav. 
 
 ** default:** `null`
 
