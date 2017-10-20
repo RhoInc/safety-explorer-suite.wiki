@@ -44,10 +44,10 @@ An array listing which safety explorer renderers to include in the output. All a
 
 An object defining the settings for the various charts in the safety explorer. There are several ways to configure settings: 
 - By default, all charts are created using their defaults settings (typically an empty object `{}`). 
-- Users can provide custom settings as a json object
-- Users can identify the location of an external settings object to be loaded (Note that external settings overwrite custom settings if both are provided)
+- Users can provide custom settings as a json object via `chartSettings.custom`
+- Users can identify the location of an external settings object to be loaded vis `chartSettings.location` (Note that custom settings overwrite external settings if both are provided.)
 
-Both custom and external settings must be specified as an array of objects, and each object must have a `renderer_name` field matching an option in `settings.renderers` in the object. For example, the settings object below would add a site filter for the outlier explorer, while all other charts would use their default values.
+Both user-defined `chartSetting.custom` objects and files specified by `chartSettings.location` must be structured as array of object. Each object must include a `renderer_name` field matching an option in `settings.renderers`. For example, the settings object below would add a site filter for the outlier explorer (all other charts would use their default settings):
 
 ```
 var settings =  {
@@ -66,11 +66,11 @@ var settings =  {
 
 ### chartSettings.custom
 
-`array` of `objects`
+`array` of `object`s
 
-An array with one settings objects per renderer. The renderer should be specified with a required `renderer_name` field.
+An array with one settings objects per renderer as described above. The renderer should be specified with a required `renderer_name` field for each object.
 
-### chartSettings.path
+### chartSettings.location
 
 `object`
 
@@ -80,5 +80,5 @@ An object specifying the location of an `array` of `objects` (as described in `c
 
 `array` of `object` 
 
-This setting has been deprecated in v0.4.0; it now automatically maps to `chartSettings.custom`
+_Deprecated in v0.4.0_. Now automatically maps to `chartSettings.custom`
   
