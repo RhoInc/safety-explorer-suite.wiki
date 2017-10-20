@@ -80,5 +80,5 @@ An object specifying the location of an `array` of `objects` (as described in `c
 
 `array` of `object` 
 
-_Deprecated in v0.4.0_. Now automatically maps to `chartSettings.custom`
+_Deprecated in v0.4.0_. Now automatically maps to `settings.chartSettings.custom`
   
