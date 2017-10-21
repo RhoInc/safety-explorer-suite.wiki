@@ -23,6 +23,23 @@ An explorer object, typically created by the `safetyExplorerSuite.createExplorer
 
 A function to initialize an explorer. `dataArray` is an array of objects providing data for the various safety charts, either via paths to comma-delimited data files (when `loadcsv=true`) or by providing valid json data for each chart (when `loadcsv=false`, which is the default). Full specifications for the dataArray object are provided below.
 
+
+## explorer.on(event, callback)
+
+A method for attaching a callback function to be called at a given point in the safety explorer's lifecycle; the `this` context of the callback is automatically assigned to the current explorer object, so that its properties can be accessed like so:
+
+```javascript
+myExplorer.on('datatransform', function(){
+  console.log(this.data)
+});
+```
+
+| Param | Type | Description |
+| --- | --- | --- |
+| event | `string` | point in the chart lifecycle at which to fire the associated callback; can be `"datatransform"`, `"chartconfig"` |
+| callback | `function` | function to run at the specified point in the chart lifecycle |
+
+
 # dataArray
 `array` of `object`
 
