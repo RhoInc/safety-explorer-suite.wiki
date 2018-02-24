@@ -2,10 +2,10 @@ This page describes planned development for the safety explorer suite at a high 
 
 # Future Development
 
-In rough priority order, planned development for the safety-explorer-suite includes:
+In rough priority order, planned development for the `safety-explorer-suite` includes:
 
-- Update R interface to use most recent versions of all charts
-- Performance improvements in `paneled-outlier-explorer`
+- Update R integration in [safetyexplorerR](https://github.com/RhoInc/safetyexploreR) interface to use most recent versions of all charts.
+- Performance improvements in [paneled-outlier-explorer](https://github.com/RhoInc/paneled-outlier-explorer)
 - Housekeeping to fully standardize parameters across charting libraries
 - Create a new "data mapping module" that does the following:
   - provides a simple UI for users to upload their data (either raw or transformed) 
@@ -14,7 +14,7 @@ In rough priority order, planned development for the safety-explorer-suite inclu
   - does some basic data checks to see if the loaded data can be used to create safety-explorer-suite
  charts. 
 - Integrate [web-codebook](https://github.com/RhoInc/web-codebook) views in to safety explorer
-- Add javascript events to support optional integrated statistical testing using an analytics backend (most likely R)
+- Implement a framework that uses standard javascript events to support (optional) integrated statistical testing using an analytics backend, and pilot implementation in [safetyexploreR](https://github.com/RhoInc/safetyexploreR)
 - New volcano plot view
 - Retire [ae-timelines](https://github.com/RhoInc/ae-timelines) in favor of the more robust [clinical-timelines](https://github.com/RhoInc/clinical-timelines)
 
