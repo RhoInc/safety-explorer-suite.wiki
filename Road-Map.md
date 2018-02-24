@@ -15,6 +15,6 @@ In rough priority order, planned development for the safety explorer suite libra
  charts. 
 - Integrate [web-codebook](https://github.com/RhoInc/web-codebook) views in to safety explorer.
 - Implement a framework that uses standard javascript events to support (optional) integrated statistical testing using an analytics backend, and create a pilot implementation in [safetyexploreR](https://github.com/RhoInc/safetyexploreR)
-- New volcano plot view
+- Create new volcano plot view
 - Retire [ae-timelines](https://github.com/RhoInc/ae-timelines) in favor of the more robust [clinical-timelines](https://github.com/RhoInc/clinical-timelines)
 
