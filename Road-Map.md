@@ -16,6 +16,7 @@ In rough priority order, planned development for the safety explorer suite libra
 - Integrate [web-codebook](https://github.com/RhoInc/web-codebook) views in to safety explorer.
 - Implement a framework that uses standard javascript events to support (optional) integrated statistical testing using an analytics backend, and create a pilot implementation in [safetyexploreR](https://github.com/RhoInc/safetyexploreR)
 - Create a new Hepatotoxicity/Hy's law module using proposed workflow from [Merz et al](https://www.ncbi.nlm.nih.gov/pubmed/25352326)
-- Create new volcano plot module
+- Create a new ECG visualization module
+- Create a new volcano plot module for AEs
 - Retire [ae-timelines](https://github.com/RhoInc/ae-timelines) in favor of the more robust [clinical-timelines](https://github.com/RhoInc/clinical-timelines)
 
