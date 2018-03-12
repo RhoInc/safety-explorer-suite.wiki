@@ -1,12 +1,12 @@
-This page describes planned development for the safety explorer suite at a high level. Standard upkeep (bug fixes, small user requests, etc.) is not included here, but is tracked in issues, milestones and projects in [each individual repository](https://rhoinc.github.io/safety-explorer-suite/).
+This page describes planned high-level development for the safety explorer suite. Standard upkeep (bug fixes, small user requests, etc.) is not included here, but is tracked in issues, milestones and projects in [each individual repository](https://rhoinc.github.io/safety-explorer-suite/).
 
 # Future Development
 
 In rough priority order, planned development for the safety explorer suite libraries includes:
 
-- Update R integration in [safetyexplorerR](https://github.com/RhoInc/safetyexploreR) to use most recent versions of all charts.
-- Performance improvements in [paneled-outlier-explorer](https://github.com/RhoInc/paneled-outlier-explorer)
-- Housekeeping to fully standardize parameters across charting libraries.
+- Update R integration in [safetyexplorerR](https://github.com/RhoInc/safetyexploreR) to use most recent versions of all charts. ([**Released**](https://github.com/RhoInc/safetyexploreR/releases/tag/v0.3.2))
+- Performance improvements in [paneled-outlier-explorer](https://github.com/RhoInc/paneled-outlier-explorer) ([*Active Development*](https://github.com/RhoInc/paneled-outlier-explorer/projects/2))
+- Housekeeping to fully standardize parameters across charting libraries. (*Active Development*)
 - Integrate [web-codebook](https://github.com/RhoInc/web-codebook) views in to safety explorer.
 - Create a new Hepatotoxicity/Hy's law module using proposed workflow from [Merz et al](https://www.ncbi.nlm.nih.gov/pubmed/25352326)
 - Create a new ECG module
