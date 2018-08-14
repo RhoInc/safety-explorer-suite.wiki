@@ -18,11 +18,10 @@ a factory to create an explorer.
 
 An explorer object, typically created by the `safetyExplorerSuite.createExplorer()` method. 
 
-## explorer.init(dataArray, loadcsv=false)
+## explorer.init(dataArray, loadcsv=false, sdtm=false)
 `function`
 
-A function to initialize an explorer. `dataArray` is an array of objects providing data for the various safety charts, either via paths to comma-delimited data files (when `loadcsv=true`) or by providing valid json data for each chart (when `loadcsv=false`, which is the default). Full specifications for the dataArray object are provided below.
-
+A function to initialize an explorer. `dataArray` is an array of objects providing data for the various safety charts, either via paths to comma-delimited data files (when `loadcsv=true`) or by providing valid json data for each chart (when `loadcsv=false`, which is the default). Expects sdtm data if `sdtm=true` and merged analysis AdAM-like data otherwise. Full specifications for the dataArray object are provided below.
 
 ## explorer.on(event, callback)
 
@@ -48,7 +47,7 @@ An object describing the data used in `explorer.init()`
 ## dataArray[].type
 `string` **required**
 
-A string specifying the type of file. Valid entries are "AEs" and "Labs". 
+A string specifying the type of file. Valid entries are "AEs" and "Labs" when `sdtm==false`, and "DM", "AE" and "BDS" when `sdtm==true`
 
 ## dataArray[].path
 `string`
