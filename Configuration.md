@@ -27,15 +27,16 @@ Optional instructions to be displayed in small text (`using <small> tag`) above 
 
 `array` or `string`
 
-An array listing which safety explorer renderers to include in the output. All available renderers are included by default. valid options are: 
+An array listing which safety explorer renderers to include in the output. All available renderers are included by default. Valid options are: 
  - "aeexplorer"
  - "ae-timelines"
  - "safety-histogram"
  - "safety-outlier-explorer"
- - "safety-shift-plot"
- - "safety-results-over-time"
  - "paneled-outlier-explorer"
- - "web-codebooks"
+ - "safety-results-over-time"
+ - "safety-shift-plot"
+ - "safety-eDISH"
+ - "web-codebook"
 
 **default:** `null`
 
