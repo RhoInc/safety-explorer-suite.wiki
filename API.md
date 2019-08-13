@@ -35,7 +35,7 @@ myExplorer.on('datatransform', function(){
 
 | Param | Type | Description |
 | --- | --- | --- |
-| event | `string` | point in the chart lifecycle at which to fire the associated callback; can be `"datatransform"`, `"chartconfig"` |
+| event | `string` | point in the chart lifecycle at which to fire the associated callback; can be `"datatransform"`, `"chartconfig"` and `"chartinit"` |
 | callback | `function` | function to run at the specified point in the chart lifecycle |
 
 
